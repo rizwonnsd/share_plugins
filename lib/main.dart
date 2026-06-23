@@ -36,7 +36,7 @@ class ContactListScreen extends StatelessWidget {
         child: Column(
           children: [
             // First TextFormField for Name
-            const TextFormField(
+            TextFormField(
               decoration: InputDecoration(
                 hintText: 'Hasan',
                 border: OutlineInputBorder(),
@@ -45,7 +45,7 @@ class ContactListScreen extends StatelessWidget {
             const SizedBox(height: 12), // Spacing between fields
 
             // Second TextFormField for Number
-            const TextFormField(
+             TextFormField(
               decoration: InputDecoration(
                 hintText: '01745-777777',
                 border: OutlineInputBorder(),
